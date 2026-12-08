@@ -60,7 +60,7 @@ axes. A plugin does not need to take them over.
 | [CarrierAce PTO 2.0](https://winctrl.com/view/goods-details.html?id=542) | **Done** (changes67; simulate-only, not tested on hardware) | Switches as keys; master caution, gear, flap and hook lamps; backlight. Protocol in MobiFlight. |
 | [CarrierAce HUD 1.0](https://winctrl.com/view/goods-details.html?id=412) | Unclear | Connects only through the UFC (SATA cable, no own USB). No open protocol found for its lamps and backlight. Potentiometers fit `MCDU_DIAL_POT`. |
 | [CarrierAce MFD 1.0](https://winctrl.com/view/goods-details.html?id=402) | Partly | Buttons and encoder work as a game controller. No screen. Backlight protocol not public. Some closed tools drive it, so a USB capture would be needed. |
-| [ViperAce ICP 1.0](https://winctrl.com/view/goods-details.html?id=544) | Best fit | The DED (200×65 dot matrix) fits the API's character screen: about 5 lines × 24 characters. 23 keys and 4 thumbwheel axes (`MCDU_DIAL_POT`). Protocol in DedSharp (MIT). |
+| [ViperAce ICP 1.0](https://winctrl.com/view/goods-details.html?id=544) | **Done** (changes70; simulate-only, not tested on hardware; keys named Button 1..32 until someone with an ICP maps them; backlight protocol unknown) | The DED (200×65 dot matrix) fits the API's character screen: about 5 lines × 24 characters. 23 keys and 4 thumbwheel axes (`MCDU_DIAL_POT`). Protocol in DedSharp (MIT). |
 
 ### Throttles and collectives
 
