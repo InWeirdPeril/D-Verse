@@ -12,11 +12,11 @@ Project MCDU 360° is a free Windows app by D-Verse. It turns a cockpit control 
 
 ## Download
 
-**[Download the D-Verse Installer](https://example.invalid/DVerseInstaller.exe)** (recommended)
+**[Download the D-Verse Installer](https://github.com/InWeirdPeril/D-Verse/releases/download/installer-v1.0.0/DVerseInstaller.exe)** (recommended)
 
 Start it, tick Project MCDU 360° and choose Next. It downloads the newest version, checks its signature and installs it for your Windows user only, so no administrator rights are needed. After that, the app keeps itself up to date and asks you before it installs anything. Step by step: [Installation](https://git.d-verse.net/D-Verse/D-Verse/wiki/Installation).
 
-Prefer the plain setup? **[Download MCDU360-Setup.exe](https://example.invalid/MCDU360-Setup-latest.exe)**. Older versions and release notes are on the **[releases page](https://example.invalid/releases)**. Plugin and device plugin authors find the **Developer Kit** (API documentation, C and Pascal declarations, Layout Designer) there and in the D-Verse Installer.
+Prefer the plain setup? **[Download MCDU360-Setup-0.1.0.exe](https://github.com/InWeirdPeril/D-Verse/releases/download/mcdu360-v0.1.0/MCDU360-Setup-0.1.0.exe)**. Older versions and release notes are on the **[releases page](https://github.com/InWeirdPeril/D-Verse/releases)**. Plugin and device plugin authors find the **Developer Kit** (API documentation, C and Pascal declarations, Layout Designer) there and in the D-Verse Installer.
 
 **System requirements:** Windows 10 (version 1803 or newer) or Windows 11. A supported device, or none at all: *Simulate Device* lets you try everything on screen.
 
