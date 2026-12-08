@@ -18,6 +18,8 @@ Start it, tick Project MCDU 360° and choose Next. It downloads the newest versi
 
 Prefer the plain setup? **[Download MCDU360-Setup-0.1.0.exe](https://github.com/InWeirdPeril/D-Verse/releases/download/mcdu360-v0.1.0/MCDU360-Setup-0.1.0.exe)**. Older versions and release notes are on the **[releases page](https://github.com/InWeirdPeril/D-Verse/releases)**. Plugin and device plugin authors find the **Developer Kit** (API documentation, C and Pascal declarations, Layout Designer) there and in the D-Verse Installer.
 
+**If Windows warns you:** the first time you start a downloaded D-Verse program, Windows may show *Windows protected your PC*. It does that for programs it hasn't seen often yet, and D-Verse programs are not yet signed with a paid code signing certificate. Choose **More info**, then **Run anyway**. To make sure your file is genuine, download it only from the links here and compare its SHA-256 checksum (PowerShell: `Get-FileHash <file>`) with `SHA256SUMS.txt` on the releases page. The D-Verse Installer and the app's updates also check every setup against D-Verse's digital signature before they run it. This is only about that Windows message: if your antivirus program reports something, please write to inweirdperil@gmail.com instead of turning it off.
+
 **System requirements:** Windows 10 (version 1803 or newer) or Windows 11. A supported device, or none at all: *Simulate Device* lets you try everything on screen.
 
 ## What it can do
