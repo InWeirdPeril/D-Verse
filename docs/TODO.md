@@ -36,9 +36,10 @@ for SimAppPro.
    colour, as MobiFlight does it.
 3. Outputs other than lamps: vibration motors (URSA MINOR), the A/T solenoid
    (PAP3), and the PTO 2 percent lights. Not in the API.
-4. The app side: today the app is built around the MCDU screen. A panel with
-   no screen needs the app (and the game plugins) to decide what its keys,
-   lamps and displays do.
+4. The app side. Decided (2026-12-08): when a panel has no screen, the screen
+   options (the pages) are not available, neither in the Layout Designer nor
+   in the app. Still open: how the app and the game plugins use the keys,
+   lamps and displays of such a panel.
 
 Axes (throttle levers, PAC levers, gear handles) stay ordinary game-controller
 axes. A plugin does not need to take them over.
