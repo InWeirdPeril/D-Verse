@@ -89,5 +89,5 @@ axes. A plugin does not need to take them over.
 - [ ] Follow up on the Microsoft false positive, then reanalyze on VirusTotal.
 - [ ] Developer Kit zip: entries use backslash paths.
 - [ ] Release script: check the C headers against the wiki (only the Pascal units are checked today).
-- [ ] Helper process is sometimes left running.
+- [x] Helper process is sometimes left running. Fixed in Project MCDU 360 6520bb7 (job object from process creation, --parent, leftover cleanup at start); retested 2026-12-08: 50 hard kills during startup, no helper left.
 - [ ] Microsoft Store (later).
