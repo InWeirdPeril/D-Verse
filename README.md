@@ -28,15 +28,12 @@ Prefer the plain setup? **[Download MCDU360-Setup.exe](https://example.invalid/M
 - **Your own look:** move keys around, change their captions and use a photo of your own device.
 - **Safe plugins:** every plugin runs on its own with limited rights. The app asks you before a new plugin is used, and again whenever its file changes.
 
-## Supported devices
+## Supported devices and plugins
 
-| Device | Status |
-|---|---|
-| WINCTRL MCDU-32 | Supported (tested with the captain unit) |
-
-| Plugin | What it does |
-|---|---|
-| Use device without plugin (built in, the default) | No game plugin needed: keys send keys and key combinations to the game in front, switch pages and set the brightness. Works with any game that can be controlled by the keyboard. |
+| Name | Kind | What it does |
+|---|---|---|
+| WINCTRL MCDU-32 | Device | Supported (tested with the captain unit). |
+| Use device without plugin | Plugin (built in, the default) | No game plugin needed: keys send keys and key combinations to the game in front, switch pages and set the brightness. Works with any game that can be controlled by the keyboard. |
 
 Plugins for individual games add actions and live values; they go into the plugin folder.
 
