@@ -24,6 +24,7 @@ as LEDs, backlight or displays.
 - [ ] [WINCTRL 32 EFIS R 1.0](https://winctrl.com/view/goods-details.html?id=865)
 - [ ] [WINCTRL 32 RMP 1.0](https://winctrl.com/view/goods-details.html?id=2065)
 - [ ] [WINCTRL 32 TCAS 1.0](https://winctrl.com/view/goods-details.html?id=1865)
+- [ ] [WINCTRL 32 AGP Metal](https://winctrl.com/view/goods-details.html?id=1585)
 - [ ] [WINCTRL 32 PAC Metal](https://winctrl.com/view/goods-details.html?id=1405)
 - [ ] [WINCTRL 3N PAP T.STD 1.0](https://winctrl.com/view/goods-details.html?id=1065)
 - [ ] [WINCTRL CarrierAce PTO 2.0](https://winctrl.com/view/goods-details.html?id=542)
