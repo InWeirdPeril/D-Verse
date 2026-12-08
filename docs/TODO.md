@@ -48,7 +48,7 @@ axes. A plugin does not need to take them over.
 
 | Device | Verdict | Notes |
 |---|---|---|
-| [32 ECAM](https://winctrl.com/view/goods-details.html?id=1565) | Possible now | Keys and lamps only, no display. Protocol in MobiFlight. Easiest start. |
+| [32 ECAM](https://winctrl.com/view/goods-details.html?id=1565) | **Done** (changes67; simulate-only, not tested on hardware) | Keys and lamps only, no display. Protocol in MobiFlight. Easiest start. |
 | [32 FCU 1.0](https://winctrl.com/view/goods-details.html?id=550) | Possible, needs segment displays | One USB for FCU plus EFIS (product IDs BB10, BC1D, BC1E, BA01). Push/pull knobs map to encoder plus keys. Lamps AP1, AP2, A/THR and others. Protocol in MobiFlight. |
 | [32 EFIS L 1.0](https://winctrl.com/view/goods-details.html?id=845) | Possible, with the FCU plugin | Not standalone: it connects through the FCU. Baro display, knobs, switches. |
 | [32 EFIS R 1.0](https://winctrl.com/view/goods-details.html?id=865) | Possible, with the FCU plugin | Same as EFIS L. |
@@ -57,7 +57,7 @@ axes. A plugin does not need to take them over.
 | [32 AGP Metal](https://winctrl.com/view/goods-details.html?id=1585) | Possible, needs segment displays | Clock (CHR, UTC, ET), gear lamps (green and red), auto-brake lamps, rotary pushes as dials. Protocol in MobiFlight. |
 | [32 PAC Metal](https://winctrl.com/view/goods-details.html?id=1405) | Only with the URSA MINOR throttle | Cascaded through the throttle's USB. Rudder trim display. Levers stay joystick axes. |
 | [3N PAP T.STD 1.0](https://winctrl.com/view/goods-details.html?id=1065) | Possible, needs segment displays | Many number fields, two-colour buttons, A/T solenoid. Protocol in MobiFlight. |
-| [CarrierAce PTO 2.0](https://winctrl.com/view/goods-details.html?id=542) | Possible now | Switches as keys; master caution, gear, flap and hook lamps; backlight. Protocol in MobiFlight. |
+| [CarrierAce PTO 2.0](https://winctrl.com/view/goods-details.html?id=542) | **Done** (changes67; simulate-only, not tested on hardware) | Switches as keys; master caution, gear, flap and hook lamps; backlight. Protocol in MobiFlight. |
 | [CarrierAce HUD 1.0](https://winctrl.com/view/goods-details.html?id=412) | Unclear | Connects only through the UFC (SATA cable, no own USB). No open protocol found for its lamps and backlight. Potentiometers fit `MCDU_DIAL_POT`. |
 | [CarrierAce MFD 1.0](https://winctrl.com/view/goods-details.html?id=402) | Partly | Buttons and encoder work as a game controller. No screen. Backlight protocol not public. Some closed tools drive it, so a USB capture would be needed. |
 | [ViperAce ICP 1.0](https://winctrl.com/view/goods-details.html?id=544) | Best fit | The DED (200×65 dot matrix) fits the API's character screen: about 5 lines × 24 characters. 23 keys and 4 thumbwheel axes (`MCDU_DIAL_POT`). Protocol in DedSharp (MIT). |
