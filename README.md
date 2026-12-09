@@ -38,7 +38,7 @@ Prefer the plain setup? **[Download MCDU360-Setup-0.1.0.exe](https://github.com/
 |---|---|---|
 | WINCTRL MCDU-32 | Device | Supported (tested with the captain unit). |
 | WINCTRL 32 ECAM | Device - Planned for 0.2.0 | Keys, key lights and backlight. Not tested on real hardware yet. |
-| WINCTRL CarrierAce PTO 2 | Device - Planned for 0.2.0 | Planned for 0.2.0 - Keys, switches, handles, indicator lights and backlight. Not tested on real hardware yet. |
+| WINCTRL CarrierAce PTO 2 | Device - Planned for 0.2.0 | Keys, switches, handles, indicator lights and backlight. Not tested on real hardware yet. |
 | WINCTRL ViperAce ICP | Device - Planned for 0.2.0 | Display, keys and thumbwheels. Not tested on real hardware yet; the keys have numbers instead of names until the key layout is known. |
 | Use device without plugin | Plugin (built in, the default) | No game plugin needed: keys send keys and key combinations to the game in front, switch pages and set the brightness. Works with any game that can be controlled by the keyboard. |
 
