@@ -5,6 +5,7 @@
 Project MCDU 360° is a free Windows app by D-Verse. It turns a cockpit control unit such as the WINCTRL MCDU-32 into a programmable key panel. The keys next to the screen get labels and actions, sorted into pages, and you switch between ready-made profiles, for example one per ship or aircraft. It works with any game that can be controlled by the keyboard, and with games that a plugin supports directly.
 
 ![Project MCDU 360° main window with the WINCTRL MCDU-32 and the Demo plugin](docs/preview.png)
+![WINCTRL MCDU-32 and the Demo plugin](docs/preview2.png) 
 
 ## Author's note
 
