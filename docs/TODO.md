@@ -27,11 +27,10 @@ for SimAppPro.
 
 **What is missing:**
 
-1. Segment displays. FCU, EFIS, PAP3, RMP, TCAS, AGP and PAC have fixed
-   number fields with dots, signs and labels, not a character grid. Proposal:
-   optional fields at the end of the API, such as GetDisplayCount, GetDisplay
-   and WriteDisplay(handle, index, text). That is a minor change: Device API
-   0.02.
+1. ~~Segment displays.~~ **Done** (changes71): Device API 0.02 has segment
+   displays, with the display types 1 = character screen and 2 = segment
+   display. FCU, EFIS, PAP3, RMP, TCAS, AGP and PAC have fixed number fields
+   with dots, signs and labels, not a character grid.
 2. Two-colour lamps (ECAM, AGP gear, PAP buttons). Workaround: one lamp per
    colour, as MobiFlight does it.
 3. Outputs other than lamps: vibration motors (URSA MINOR), the A/T solenoid
@@ -53,7 +52,7 @@ axes. A plugin does not need to take them over.
 | [32 EFIS L 1.0](https://winctrl.com/view/goods-details.html?id=845) | Possible, with the FCU plugin | Not standalone: it connects through the FCU. Baro display, knobs, switches. |
 | [32 EFIS R 1.0](https://winctrl.com/view/goods-details.html?id=865) | Possible, with the FCU plugin | Same as EFIS L. |
 | [32 RMP 1.0](https://winctrl.com/view/goods-details.html?id=2065) | Possible, needs segment displays | Two 6-digit frequency fields, double knob with push (fits `MCDU_DIAL_DOUBLE`), SEL lamp. Protocol in MobiFlight. Users report some trouble with it. |
-| [32 TCAS 1.0](https://winctrl.com/view/goods-details.html?id=1865) | Possible, needs segment displays | 4-digit code display, ATC FAIL lamp, rotary switches as keys. Protocol in MobiFlight. |
+| [32 TCAS 1.0](https://winctrl.com/view/goods-details.html?id=1865) | **Done** (changes71; simulate-only, not tested on hardware: keys, code display as segment display, ATC FAIL light, 3 backlights) | 4-digit code display, ATC FAIL lamp, rotary switches as keys. Protocol in MobiFlight. |
 | [32 AGP Metal](https://winctrl.com/view/goods-details.html?id=1585) | Possible, needs segment displays | Clock (CHR, UTC, ET), gear lamps (green and red), auto-brake lamps, rotary pushes as dials. Protocol in MobiFlight. |
 | [32 PAC Metal](https://winctrl.com/view/goods-details.html?id=1405) | Only with the URSA MINOR throttle | Cascaded through the throttle's USB. Rudder trim display. Levers stay joystick axes. |
 | [3N PAP T.STD 1.0](https://winctrl.com/view/goods-details.html?id=1065) | Possible, needs segment displays | Many number fields, two-colour buttons, A/T solenoid. Protocol in MobiFlight. |
@@ -76,8 +75,8 @@ axes. A plugin does not need to take them over.
 
 1. ECAM and PTO 2: these work with the current API.
 2. ViperAce ICP: it fits the screen model of the app.
-3. Device API 0.02 with segment displays, then FCU with EFIS, RMP, TCAS, AGP
-   and PAP3.
+3. Device API 0.02 with segment displays and the TCAS: done (changes71). Next
+   on it: FCU with EFIS, RMP, AGP and PAP3.
 4. URSA MINOR with PAC.
 5. The rest only if there is demand: HUD, MFD and the Orion 2 base.
 
