@@ -42,6 +42,7 @@ Prefer the plain setup? **[Download MCDU360-Setup-0.1.0.exe](https://github.com/
 | WINCTRL ViperAce ICP | Device | Display, keys and thumbwheels. Not tested on real hardware yet; the keys have numbers instead of names until the key layout is known. |
 | WINCTRL 32 TCAS | Device | Keys, switch positions, the code display and the ATC FAIL light. Not tested on real hardware yet. |
 | Use device without plugin | Plugin (built in, the default) | No game plugin needed: keys send keys and key combinations to the game in front, switch pages and set the brightness. Works with any game that can be controlled by the keyboard. |
+| Elite Dangerous | Plugin | Runs your own key bindings from the game's settings, lights lamps from the ship's state (landing gear, hardpoints, mass lock, heat, low fuel and more) and shows live values such as fuel, the current system and the jumps left on your route. Comes with a ready-made profile for the WINCTRL MCDU-32. |
 
 Plugins for individual games add actions and live values; they go into the plugin folder.
 
@@ -61,7 +62,7 @@ Project MCDU 360° is free to use, also commercially, and may be passed on uncha
 
 ## Trademarks
 
-All product names, company names and trademarks mentioned are the property of their respective owners and are used for identification only. D-Verse is not affiliated with them. Project MCDU 360° is an independent project and is not made, endorsed or supported by the makers of the devices it works with.
+All product names, company names and trademarks mentioned are the property of their respective owners and are used for identification only. D-Verse is not affiliated with them. Project MCDU 360° is an independent project and is not made, endorsed or supported by the makers of the devices it works with. Elite Dangerous is a trademark of Frontier Developments plc; the Elite Dangerous plugin is not affiliated with or endorsed by Frontier Developments.
 
 ## Contact
 
