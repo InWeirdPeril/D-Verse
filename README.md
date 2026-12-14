@@ -41,7 +41,14 @@ Prefer the plain setup? **[Download MCDU360-Setup-0.1.0.exe](https://github.com/
 | WINCTRL 32 ECAM | Device | Keys, key lights and backlight. Not tested on real hardware yet. |
 | WINCTRL CarrierAce PTO 2 | Device | Keys, switches, handles, indicator lights and backlight. Not tested on real hardware yet. |
 | WINCTRL ViperAce ICP | Device | Display, keys and thumbwheels. Not tested on real hardware yet; the keys have numbers instead of names until the key layout is known. |
-| Use device without plugin | Plugin (built in, the default) | No game plugin needed: keys send keys and key combinations to the game in front, switch pages and set the brightness. Works with any game that can be controlled by the keyboard. |
+
+## Supported games (Plugins)
+
+| Name | Kind | What it does |
+|---|---|---|
+| Use device without plugin | Plugin | No game plugin needed: keys send keys and key combinations to the game in front, switch pages and set the brightness. Works with any game that can be controlled by the keyboard. |
+| Elite Dangerous | Plugin | Runs your own key bindings from the game's settings, lights lamps from the ship's state (landing gear, hardpoints, mass lock, heat, low fuel and more) and shows live values such as fuel, the current system and the jumps left on your route. Comes with a ready-made profile. |
+| Arma 3 | Plugin | Lights lamps and shows live values from your soldier and vehicle (engine, lights, collision lights, auto hover, speed, altitude, fuel, damage, weapon, fire mode, rounds and more) and runs actions such as lights, engine, gear, flaps, stance and night vision from your device keys. Needs the client-side Arma 3 mod **Project MCDU 360° Link** in the game (nothing on the server). Comes with a ready-made profile. |
 
 Plugins for individual games add actions and live values; they go into the plugin folder.
 
