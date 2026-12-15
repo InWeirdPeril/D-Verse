@@ -5,7 +5,7 @@
 Candidates for device plugins. They are not available for testing, so each
 plugin is tested with a simulated device only.
 
-### Findings (2026-12-08)
+### Findings (08.12.2026)
 
 All devices are WINCTRL (formerly WinWing) devices, USB vendor ID 0x4098, like
 the MCDU-32. The product pages were read, along with these public sources:
@@ -35,7 +35,7 @@ for SimAppPro.
    colour, as MobiFlight does it.
 3. Outputs other than lamps: vibration motors (URSA MINOR), the A/T solenoid
    (PAP3), and the PTO 2 percent lights. Not in the API.
-4. The app side. Decided (2026-12-08): when a panel has no screen, the screen
+4. The app side. Decided (08.12.2026): when a device has no screen, the screen
    options (the pages) are not available, neither in the Layout Designer nor
    in the app. Still open: how the app and the game plugins use the keys,
    lamps and displays of such a panel.
@@ -83,10 +83,10 @@ axes. A plugin does not need to take them over.
 ## Technical and release
 
 - [ ] D-Verse Installer: self-update does not replace the old exe.
-- [ ] D-Verse Installer: its own update key and release script (on hold).
+- [x] D-Verse Installer: its own update key and release script (Installer 1.1.0).
 - [ ] Code signing certificate and `codesign.json`, to turn on the prepared signing step.
 - [ ] Follow up on the Microsoft false positive, then reanalyze on VirusTotal.
 - [ ] Developer Kit zip: entries use backslash paths.
-- [ ] Release script: check the C headers against the wiki (only the Pascal units are checked today).
-- [x] Helper process is sometimes left running. Fixed in Project MCDU 360 6520bb7 (job object from process creation, --parent, leftover cleanup at start); retested 2026-12-08: 50 hard kills during startup, no helper left.
+- [ ] Release script: check the C headers against the wiki (only the Pascal units are checked today). Patch ready: `tools\release\Release.patch` in Project MCDU 360.
+- [x] Helper process is sometimes left running. Fixed in Project MCDU 360 6520bb7 (job object from process creation, --parent, leftover cleanup at start); retested 08.12.2026: 50 hard kills during startup, no helper left.
 - [ ] Microsoft Store (later).
