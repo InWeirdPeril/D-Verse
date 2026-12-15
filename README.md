@@ -33,7 +33,7 @@ Prefer the plain setup? **[Download MCDU360-Setup-0.3.0.exe](https://github.com/
 - **Your own look:** move keys around, change their captions and use a photo of your own device.
 - **Safe plugins:** every plugin runs on its own with limited rights. The app asks you before a new plugin is used, and again whenever its file changes.
 
-## Supported devices and plugins
+## Supported devices
 
 | Name | Kind | What it does |
 |---|---|---|
