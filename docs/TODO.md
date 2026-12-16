@@ -82,7 +82,7 @@ axes. A plugin does not need to take them over.
 
 ## Technical and release
 
-- [ ] D-Verse Installer: self-update does not replace the old exe.
+- [x] D-Verse Installer: self-update does not replace the old exe. Works: tested 16.12.2026, the update from 1.1.0 to 1.2.0 replaced the exe.
 - [x] D-Verse Installer: its own update key and release script (Installer 1.1.0).
 - [ ] Code signing certificate and `codesign.json`, to turn on the prepared signing step.
 - [ ] Follow up on the Microsoft false positive, then reanalyze on VirusTotal.
