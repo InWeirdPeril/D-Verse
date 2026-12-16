@@ -89,4 +89,3 @@ axes. A plugin does not need to take them over.
 - [x] Developer Kit zip: entries use backslash paths. Fixed: Release.ps1 builds every zip with "/" (New-Zip).
 - [x] Release script: check the C headers against the wiki (only the Pascal units are checked today). Done: Release.ps1 compares the records and functions of both headers with the wiki.
 - [x] Helper process is sometimes left running. Fixed in Project MCDU 360 6520bb7 (job object from process creation, --parent, leftover cleanup at start); retested 08.12.2026: 50 hard kills during startup, no helper left.
-- [ ] Microsoft Store (later).
