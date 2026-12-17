@@ -73,4 +73,4 @@ All product names, company names and trademarks mentioned are the property of th
 
 ## Contact
 
-D-Verse · [www.d-verse.net](https://www.d-verse.net) · inweirdperil@gmail.com
+D-Verse · [www.d-verse.net](https://www.d-verse.net)
