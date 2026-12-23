@@ -13,7 +13,7 @@ Project MCDU 360° is a free Windows app by D-Verse. It turns a cockpit control 
 
 ## Download
 
-**[Download the D-Verse Installer](https://github.com/InWeirdPeril/D-Verse/releases/download/installer-v1.3.0/DVerseInstaller.exe)** (recommended)
+**[Download the D-Verse Installer](https://github.com/InWeirdPeril/D-Verse/releases/download/installer-v1.3.1/DVerseInstaller.exe)** (recommended)
 
 Start it, tick Project MCDU 360° and, below it, your devices and games, then choose Next. It downloads the newest versions, checks its signature and installs it for your Windows user only, so no administrator rights are needed. After that, the app keeps itself up to date and asks you before it installs anything. Step by step: [Installation](https://github.com/InWeirdPeril/D-Verse/wiki/Installation).
 
