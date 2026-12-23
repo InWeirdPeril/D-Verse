@@ -89,3 +89,16 @@ axes. A plugin does not need to take them over.
 - [x] Developer Kit zip: entries use backslash paths. Fixed: Release.ps1 builds every zip with "/" (New-Zip).
 - [x] Release script: check the C headers against the wiki (only the Pascal units are checked today). Done: Release.ps1 compares the records and functions of both headers with the wiki.
 - [x] Helper process is sometimes left running. Fixed in Project MCDU 360 6520bb7 (job object from process creation, --parent, leftover cleanup at start); retested 08.12.2026: 50 hard kills during startup, no helper left.
+
+## After the release: new features
+
+New ideas wait here during the pre-release feature stop (since 23.12.2026).
+
+- [ ] Extensions for game plugins: DLLs that add actions and values from other
+  sources to a game plugin's profiles. Concept:
+  [Game plugin extensions](https://claude.ai/artifact/ExLgJRtmfwB3ZmiqnoimpA).
+  - Decided (23.12.2026): a profile may use its own plugin and that plugin's
+    extensions, and an extension names the game plugins it belongs to.
+  - Planned: actions that reach other people (e.g. an emergency call) run only
+    after a long press and never repeat.
+  - Needs plugin API 0.03. Not started.
