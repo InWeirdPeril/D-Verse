@@ -94,11 +94,9 @@ axes. A plugin does not need to take them over.
 
 New ideas wait here during the pre-release feature stop (since 23.12.2026).
 
-- [ ] Extensions for game plugins: DLLs that add actions and values from other
-  sources to a game plugin's profiles. Concept:
-  [Game plugin extensions](https://claude.ai/artifact/ExLgJRtmfwB3ZmiqnoimpA).
-  - Decided (23.12.2026): a profile may use its own plugin and that plugin's
-    extensions, and an extension names the game plugins it belongs to.
-  - Planned: actions that reach other people (e.g. an emergency call) run only
-    after a long press and never repeat.
-  - Needs plugin API 0.03. Not started.
+- [ ] First real extension for a game plugin. The extensions themselves are
+  built for the next release (branches `dll-extensions`, see
+  [Game plugin extensions](https://claude.ai/artifact/ExLgJRtmfwB3ZmiqnoimpA));
+  what is missing is one that connects to a real service.
+  - Extensions that work with any game (e.g. Discord, OBS) could follow; for
+    now an extension names the game plugins it belongs to.
