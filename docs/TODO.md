@@ -48,14 +48,14 @@ axes. A plugin does not need to take them over.
 | Device | Verdict | Notes |
 |---|---|---|
 | [32 ECAM](https://winctrl.com/view/goods-details.html?id=1565) | **Done** (changes67; simulate-only, not tested on hardware) | Keys and lamps only, no display. Protocol in MobiFlight. Easiest start. |
-| [32 FCU 1.0](https://winctrl.com/view/goods-details.html?id=550) | Possible, needs segment displays | One USB for FCU plus EFIS (product IDs BB10, BC1D, BC1E, BA01). Push/pull knobs map to encoder plus keys. Lamps AP1, AP2, A/THR and others. Protocol in MobiFlight. |
-| [32 EFIS L 1.0](https://winctrl.com/view/goods-details.html?id=845) | Possible, with the FCU plugin | Not standalone: it connects through the FCU. Baro display, knobs, switches. |
-| [32 EFIS R 1.0](https://winctrl.com/view/goods-details.html?id=865) | Possible, with the FCU plugin | Same as EFIS L. |
-| [32 RMP 1.0](https://winctrl.com/view/goods-details.html?id=2065) | Possible, needs segment displays | Two 6-digit frequency fields, double knob with push (fits `MCDU_DIAL_DOUBLE`), SEL lamp. Protocol in MobiFlight. Users report some trouble with it. |
+| [32 FCU 1.0](https://winctrl.com/view/goods-details.html?id=550) | **Done** (released with 0.5.0; simulate-only, not tested on hardware) | One USB for FCU plus EFIS (product IDs BB10, BC1D, BC1E, BA01). Push/pull knobs map to encoder plus keys. Lamps AP1, AP2, A/THR and others. Protocol in MobiFlight. |
+| [32 EFIS L 1.0](https://winctrl.com/view/goods-details.html?id=845) | **Done** (released with 0.5.0; simulate-only, not tested on hardware) | Not standalone: it connects through the FCU. Baro display, knobs, switches. |
+| [32 EFIS R 1.0](https://winctrl.com/view/goods-details.html?id=865) | **Done** (released with 0.5.0; simulate-only, not tested on hardware) | Same as EFIS L. |
+| [32 RMP 1.0](https://winctrl.com/view/goods-details.html?id=2065) | **Done** (released with 0.5.0; simulate-only, not tested on hardware) | Two 6-digit frequency fields, double knob with push (fits `MCDU_DIAL_DOUBLE`), SEL lamp. Protocol in MobiFlight. Users report some trouble with it. |
 | [32 TCAS 1.0](https://winctrl.com/view/goods-details.html?id=1865) | **Done** (changes71; simulate-only, not tested on hardware: keys, code display as segment display, ATC FAIL light, 3 backlights) | 4-digit code display, ATC FAIL lamp, rotary switches as keys. Protocol in MobiFlight. |
-| [32 AGP Metal](https://winctrl.com/view/goods-details.html?id=1585) | Possible, needs segment displays | Clock (CHR, UTC, ET), gear lamps (green and red), auto-brake lamps, rotary pushes as dials. Protocol in MobiFlight. |
-| [32 PAC Metal](https://winctrl.com/view/goods-details.html?id=1405) | Only with the URSA MINOR throttle | Cascaded through the throttle's USB. Rudder trim display. Levers stay joystick axes. |
-| [3N PAP T.STD 1.0](https://winctrl.com/view/goods-details.html?id=1065) | Possible, needs segment displays | Many number fields, two-colour buttons, A/T solenoid. Protocol in MobiFlight. |
+| [32 AGP Metal](https://winctrl.com/view/goods-details.html?id=1585) | **Done** (released with 0.5.0; simulate-only, not tested on hardware) | Clock (CHR, UTC, ET), gear lamps (green and red), auto-brake lamps, rotary pushes as dials. Protocol in MobiFlight. |
+| [32 PAC Metal](https://winctrl.com/view/goods-details.html?id=1405) | **Done** (released with 0.5.0; simulate-only, not tested on hardware) | Cascaded through the throttle's USB. Rudder trim display. Levers stay joystick axes. |
+| [3N PAP T.STD 1.0](https://winctrl.com/view/goods-details.html?id=1065) | **Done** (released with 0.5.0; simulate-only, not tested on hardware) | Many number fields, two-colour buttons, A/T solenoid. Protocol in MobiFlight. |
 | [CarrierAce PTO 2.0](https://winctrl.com/view/goods-details.html?id=542) | **Done** (changes67; simulate-only, not tested on hardware) | Switches as keys; master caution, gear, flap and hook lamps; backlight. Protocol in MobiFlight. |
 | [CarrierAce HUD 1.0](https://winctrl.com/view/goods-details.html?id=412) | Unclear | Connects only through the UFC (SATA cable, no own USB). No open protocol found for its lamps and backlight. Potentiometers fit `MCDU_DIAL_POT`. |
 | [CarrierAce MFD 1.0](https://winctrl.com/view/goods-details.html?id=402) | Partly | Buttons and encoder work as a game controller. No screen. Backlight protocol not public. Some closed tools drive it, so a USB capture would be needed. |
@@ -67,8 +67,8 @@ axes. A plugin does not need to take them over.
 |---|---|---|
 | [Orion2 CarrierAce Throttle Combo](https://winctrl.com/view/goods-details.html?id=6885) | Little use | Axes and buttons are a game controller. Only extras: backlight plus A-A/A-G lamps (kernel driver as reference). |
 | [Orion2 ViperAce EX Throttle Combo](https://winctrl.com/view/goods-details.html?id=342) | Little use | Same Orion 2 base as above. |
-| [URSA MINOR 32 Throttle Metal](https://winctrl.com/view/goods-details.html?id=1385) | Possible for the extras | FIRE and FAULT lamps, backlight; vibration is not in the API. Protocol in MobiFlight. |
-| [URSA MINOR 32 Throttle Metal / 32 PAC Metal](https://winctrl.com/view/goods-details.html?id=1665) | Possible for the extras | Throttle plus PAC on one USB: lamps and trim display (needs segment displays). |
+| [URSA MINOR 32 Throttle Metal](https://winctrl.com/view/goods-details.html?id=1385) | **Done** (released with 0.5.0; simulate-only, not tested on hardware) | FIRE and FAULT lamps, backlight; vibration is not in the API. Protocol in MobiFlight. |
+| [URSA MINOR 32 Throttle Metal / 32 PAC Metal](https://winctrl.com/view/goods-details.html?id=1665) | **Done** (released with 0.5.0; simulate-only, not tested on hardware) | Throttle plus PAC on one USB: lamps and trim display (needs segment displays). |
 | [Orion2 Black Shark Collective Combo](https://winctrl.com/view/goods-details.html?id=344) | Little use | Collective grip on the Orion 2 base; only the base backlight and lamps. |
 
 ### Suggested order
@@ -94,9 +94,37 @@ axes. A plugin does not need to take them over.
 
 New ideas wait here during the pre-release feature stop (since 23.12.2026).
 
+- [x] vJoy support, optional: our app acts as a game controller. Two new
+  actions, "Controller button" and "Controller axis", so that keys, dials and
+  touch sliders can drive real buttons and smooth axes (throttle, mining laser
+  power, zoom). Greyed out unless the user has installed vJoy; we do not ship
+  the driver. Done, released with 0.5.0. Still to try: the real driver,
+  anti-cheat of the games, and whether an extra controller mixes up existing
+  bindings.
 - [ ] First real extension for a game plugin. The extensions themselves are
   built for the next release (branches `dll-extensions`, see
   [Game plugin extensions](https://claude.ai/artifact/ExLgJRtmfwB3ZmiqnoimpA));
   what is missing is one that connects to a real service.
   - Extensions that work with any game (e.g. Discord, OBS) could follow; for
     now an extension names the game plugins it belongs to.
+- [x] Full-screen content from a plugin (needed for Microsoft Flight Simulator
+  and DCS). A game plugin should be able to fill a whole character screen, for
+  example with an aircraft's own CDU: colour and text size per character, and
+  updates quick enough for typing. Today each part of a page row has one colour
+  and one size, and pages with live values redraw about once a second. The
+  device API can already do it (`McduScreenCell`); the plugin API cannot. Done,
+  released with 0.5.0 (plugin API 0.04, text screens).
+- [x] Automatic profile per aircraft (needed for Microsoft Flight Simulator and
+  DCS). A game plugin should be able to tell the app which aircraft is loaded,
+  so that the matching profile starts by itself. Today the user switches by
+  hand. Done, released with 0.5.0; Star Citizen, Elite Dangerous and Arma 3
+  report the vehicle.
+- [ ] Game plugin for Assetto Corsa (the original, Competizione and EVO; Rally
+  if it works the same way). The games share live data in memory, no mod
+  needed: speed, revs, gear, fuel, lap times, tyre temperatures; Competizione
+  also pit limiter, TC, ABS, flags, lights and wipers. Actions go through the
+  game's keyboard shortcuts. Test first: may a plugin with low rights read this
+  memory? EVO's data layout still changes with game updates.
+- [ ] Game plugin for Farming Simulator 22 and 25. Needs a small mod of our own
+  that sends the vehicle data to the plugin over a named pipe, the same setup
+  as Arma 3. Actions go through the game's keyboard shortcuts.
