@@ -101,12 +101,21 @@ New ideas wait here during the pre-release feature stop (since 23.12.2026).
   the driver. Done, released with 0.5.0. Still to try: the real driver,
   anti-cheat of the games, and whether an extra controller mixes up existing
   bindings.
-- [ ] First real extension for a game plugin. The extensions themselves are
-  built for the next release (branches `dll-extensions`, see
-  [Game plugin extensions](https://claude.ai/artifact/ExLgJRtmfwB3ZmiqnoimpA));
-  what is missing is one that connects to a real service.
-  - Extensions that work with any game (e.g. Discord, OBS) could follow; for
-    now an extension names the game plugins it belongs to.
+- [x] First real extension for a game plugin: OBS, see below. Done with 0.6.0.
+- [x] Extensions for every game plugin (decided 27.12.2026). Done with 0.6.0:
+  `Extends = '*'` (plugin
+  API 0.05). Such an extension can be ticked for each game plugin and for
+  devices without one. Older app versions are not offered the package.
+- [x] OBS extension (for every game plugin): scenes, streaming, recording, replay
+  buffer, microphone, volume and sources; live values for lamps and text.
+  Done with 0.6.0, version 0.1.0. Tested with OBS 30.0.2 on Linux; the
+  connection works on Windows, too. Still to try: a real stream, the virtual
+  camera. The WebSocket connection (`X9WebSocket` in Common) is
+  ready for Voicemod too.
+- [ ] Voicemod extension (for every game plugin). Uses the official Control API: voices, voice
+  changer, hear myself, mute, bleep, soundboard. First ask Voicemod whether one
+  key may ship with the extension and whether the name may be used, and test
+  the interface with the current Voicemod version.
 - [x] Full-screen content from a plugin (needed for Microsoft Flight Simulator
   and DCS). A game plugin should be able to fill a whole character screen, for
   example with an aircraft's own CDU: colour and text size per character, and
