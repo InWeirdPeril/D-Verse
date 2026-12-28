@@ -112,6 +112,9 @@ New ideas wait here during the pre-release feature stop (since 23.12.2026).
   connection works on Windows, too. Still to try: a real stream, the virtual
   camera. The WebSocket connection (`X9WebSocket` in Common) is
   ready for Voicemod too.
+- [ ] DCS World plugin: version 0.1.0 built and merged 28.12.2026,
+  not released. Tested with a stand-in and the control lists of DCS-BIOS 0.11.9.
+  Still to try: the real game.
 - [ ] Voicemod extension (for every game plugin). Uses the official Control API: voices, voice
   changer, hear myself, mute, bleep, soundboard. First ask Voicemod whether one
   key may ship with the extension and whether the name may be used, and test
