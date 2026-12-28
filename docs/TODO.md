@@ -115,6 +115,10 @@ New ideas wait here during the pre-release feature stop (since 23.12.2026).
 - [ ] DCS World plugin: version 0.1.0 built and merged 28.12.2026,
   not released. Tested with a stand-in and the control lists of DCS-BIOS 0.11.9.
   Still to try: the real game.
+- [ ] X-Plane plugin: version 0.1.0 built 28.12.2026, not merged, not released. Tested with a
+  stand-in and X-Plane's own list of values and commands. Still to try: the real game (the free
+  demo of X-Plane 12 is enough for X-Plane's own aircraft), above all the CDUs of add-on aircraft
+  and the keys of the second CDU.
 - [ ] Voicemod extension (for every game plugin). Uses the official Control API: voices, voice
   changer, hear myself, mute, bleep, soundboard. First ask Voicemod whether one
   key may ship with the extension and whether the name may be used, and test
