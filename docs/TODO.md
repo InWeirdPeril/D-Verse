@@ -85,7 +85,7 @@ axes. A plugin does not need to take them over.
 - [x] D-Verse Installer: self-update does not replace the old exe. Works: tested 16.12.2026, the update from 1.1.0 to 1.2.0 replaced the exe.
 - [x] D-Verse Installer: its own update key and release script (Installer 1.1.0).
 - [ ] Code signing certificate and `codesign.json`, to turn on the prepared signing step.
-- [ ] Follow up on the Microsoft false positive, then reanalyze on VirusTotal.
+- [x] Follow up on the Microsoft false positive, then reanalyze on VirusTotal. Closed 28.12.2026: no answer from Microsoft, but no reports of problems either.
 - [x] Developer Kit zip: entries use backslash paths. Fixed: Release.ps1 builds every zip with "/" (New-Zip).
 - [x] Release script: check the C headers against the wiki (only the Pascal units are checked today). Done: Release.ps1 compares the records and functions of both headers with the wiki.
 - [x] Helper process is sometimes left running. Fixed in Project MCDU 360 6520bb7 (job object from process creation, --parent, leftover cleanup at start); retested 08.12.2026: 50 hard kills during startup, no helper left.
@@ -112,15 +112,18 @@ New ideas wait here during the pre-release feature stop (since 23.12.2026).
   connection works on Windows, too. Still to try: a real stream, the virtual
   camera. The WebSocket connection (`X9WebSocket` in Common) is
   ready for Voicemod too.
-- [ ] DCS World plugin: version 0.1.0 built and merged 28.12.2026,
-  not released. Tested with a stand-in and the control lists of DCS-BIOS 0.11.9.
+- [x] A profile that does not fit the device must not start by itself. Done with
+  0.6.1. Check it before a ship or aircraft starts a profile, warn at program start
+  when the saved profile does not fit, and ask which device a profile is for
+  when it is saved on a different one.
+- [x] DCS World plugin: version 0.1.0, released with 0.6.1. Tested with a stand-in and the control lists of DCS-BIOS 0.11.9.
   Still to try: the real game.
-- [ ] Microsoft Flight Simulator plugin (2020 and 2024): version 0.1.0 built
-  and merged 28.12.2026, not released. Tested with a stand-in only. Still to try:
+- [x] Microsoft Flight Simulator plugin (2020 and 2024): version 0.1.0,
+  released with 0.6.1. Tested with a stand-in only. Still to try:
   the real simulator (is port 500 open by default, does the pipe work for a program with
   low rights), the CDU of the PMDG 737 and 777, the FlyByWire A32NX with
   SimBridge, and a simulator on a second PC.
-- [ ] X-Plane plugin: version 0.1.0 built and merged 28.12.2026, not released. Tested with a
+- [x] X-Plane plugin: version 0.1.0, released with 0.6.1. Tested with a
   stand-in and X-Plane's own list of values and commands. Still to try: the real game (the free
   demo of X-Plane 12 is enough for X-Plane's own aircraft), above all the CDUs of add-on aircraft
   and the keys of the second CDU.
@@ -149,3 +152,16 @@ New ideas wait here during the pre-release feature stop (since 23.12.2026).
 - [ ] Game plugin for Farming Simulator 22 and 25. Needs a small mod of our own
   that sends the vehicle data to the plugin over a named pipe, the same setup
   as Arma 3. Actions go through the game's keyboard shortcuts.
+
+## Nice to have (no priority)
+
+- [ ] Photoshop extension (for every game plugin): tools, brush size and
+  hardness, layers, undo, the user's own Photoshop actions; live values for
+  lamps and text. Needs a small plugin of our own inside Photoshop (UXP), which
+  can only call out, so our side needs a WebSocket server (`X9WebSocket` is a
+  client only). Name: only "for Adobe Photoshop", no Adobe logos.
+- [ ] DaVinci Resolve extension (for every game plugin), for the free and the
+  Studio version: read the user's keyboard shortcuts from Resolve, offer its
+  commands by name and send the keys. Later, if people ask for it: live values
+  (page, timecode, render progress). They need Resolve Studio and a 64-bit
+  helper program.
