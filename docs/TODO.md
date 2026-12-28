@@ -115,6 +115,11 @@ New ideas wait here during the pre-release feature stop (since 23.12.2026).
 - [ ] DCS World plugin: version 0.1.0 built and merged 28.12.2026,
   not released. Tested with a stand-in and the control lists of DCS-BIOS 0.11.9.
   Still to try: the real game.
+- [ ] Microsoft Flight Simulator plugin (2020 and 2024): version 0.1.0 built
+  and merged 28.12.2026, not released. Tested with a stand-in only. Still to try:
+  the real simulator (is port 500 open by default, does the pipe work for a program with
+  low rights), the CDU of the PMDG 737 and 777, the FlyByWire A32NX with
+  SimBridge, and a simulator on a second PC.
 - [ ] X-Plane plugin: version 0.1.0 built and merged 28.12.2026, not released. Tested with a
   stand-in and X-Plane's own list of values and commands. Still to try: the real game (the free
   demo of X-Plane 12 is enough for X-Plane's own aircraft), above all the CDUs of add-on aircraft
